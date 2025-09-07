@@ -1,38 +1,12 @@
-.App {
-  text-align: center;
+body {
+  font-family: 'Orbitron', sans-serif; /* You can load Orbitron or Exo from Google Fonts for futuristic look */
+  background: radial-gradient(circle at top, #0f172a, #000);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+button, h1, h2 {
+  letter-spacing: 1px;
+}
+.glow-text {
+  text-shadow: 0 0 2px #0ff, 0 0 4px #00f;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
